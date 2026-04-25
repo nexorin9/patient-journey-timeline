@@ -1,0 +1,31 @@
+patient-journey-timeline - 进度跟踪
+================================
+任务总数: 26
+已完成: 17
+
+[Task #1] 创建项目子目录结构、.gitignore、README.md（中文+打赏区块）、progress.txt - 已完成
+[Task #2] 创建Python数据模型层（patient_journey/data/models.py） - 已完成
+[Task #3] 创建Python数据模拟层（patient_journey/data/simulator.py） - 已完成
+[Task #4] 创建Python数据读取层（patient_journey/data/reader.py） - 已完成
+[Task #5] 创建Python时间线对齐引擎（patient_journey/engine/aligner.py） - 已完成
+[Task #6] 创建Python异常检测规则引擎（patient_journey/engine/anomaly.py） - 已完成
+[Task #7] 创建Python可视化数据导出器（patient_journey/engine/exporter.py） - 已完成
+[Task #8] 创建Python CLI入口（patient_journey/cli.py） - 已完成
+[Task #9] 创建Python项目配置文件（pyproject.toml / setup.py + requirements.txt） - 已完成
+[Task #10] 创建TypeScript项目骨架（tsconfig.json + package.json + .gitignore） - 已完成
+[Task #11] 创建TypeScript数据模型（src/types/event.ts） - 已完成
+[Task #12] 创建TypeScript CLI命令框架（src/cli/commands.ts） - 已完成
+[Task #13] 创建TypeScript Python子进程调用层（src/python/interop.ts） - 已完成
+[Task #14] 创建HTML时间线可视化模板（src/templates/timeline.html） - 已完成
+[Task #15] 创建TypeScript HTML渲染器（src/renderer/timelineRenderer.ts） - 已完成
+[Task #16] 实现TypeScript CLI主程序（src/index.ts → dist/ → CLI可执行） - 已完成
+[Task #17] 创建CLI分析摘要命令（src/cli/analyzeCommand.ts） - 已完成
+[Task #18] 实现患者轨迹批量处理命令（src/cli/batchCommand.ts） - 已完成
+[Task #19] 添加CLI全局统计命令（src/cli/statsCommand.ts） - 待完成
+[Task #20] 实现单患者查询命令（src/cli/queryCommand.ts） - 待完成
+[Task #21] 创建Python单元测试（tests/python/test_*.py） - 待完成
+[Task #22] 创建TypeScript单元测试（tests/typescript/*.test.ts） - 待完成
+[Task #23] 创建示例数据集（data/sample/目录） - 待完成
+[Task #24] 创建CLI使用文档（docs/cli-guide.md） - 待完成
+[Task #25] 完善README.md（补充：功能说明、技术架构、快速开始） - 待完成
+[Task #26] 发布前清理（删除构建产物、缓存、临时文件） - 待完成

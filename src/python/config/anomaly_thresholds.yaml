@@ -1,0 +1,15 @@
+# 异常检测阈值配置
+# 用于 patient-journey-timeline 项目
+
+anomaly_detection:
+  # 候诊超时阈值（分钟）
+  # 超过此值将触发 WAIT_LONG 异常
+  wait_long_minutes: 60.0
+
+  # 间隔异常检测参数
+  # 当间隔超过 均值 + gap_std_multiplier * 标准差 时触发异常
+  gap_std_multiplier: 3.0
+
+  # 最小有效间隔（分钟）
+  # 小于此值的间隔认为是同时发生的正常事件
+  gap_min_minutes: 1.0
